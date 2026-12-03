@@ -37,8 +37,6 @@
 
 <img src="https://streak-stats.demolab.com?user=cybilal&theme=transparent&hide_border=true&ring=2563EB&fire=38BDF8&currStreakLabel=2563EB" alt="GitHub contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cybilal&bg_color=00000000&color=2563EB&line=38BDF8&point=93C5FD&area=true&hide_border=true" alt="GitHub activity graph" />
-
 </div>
 
 ---
