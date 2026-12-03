@@ -1,13 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
-  <img alt="Bilal Sarwar — developer portfolio" src="art/header-light.svg">
+  <img alt="Bilal Sarwar — university student and developer" src="art/header-light.svg">
 </picture>
 
 <div align="center">
 
 # Hey there, I'm Bilal 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C77DAA&center=true&vCenter=true&width=560&lines=Developer+%7C+Builder+%7C+Problem+Solver;Creating+useful+things+with+code;Always+learning.+Always+shipping." alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C77DAA&center=true&vCenter=true&width=600&lines=University+Student+%7C+Developer+in+Progress;Learning%2C+building%2C+and+growing+every+day;Creating+useful+things+with+code" alt="Typing introduction" />
 
 <a href="https://github.com/cybilal?tab=followers"><img src="https://img.shields.io/github/followers/cybilal?style=for-the-badge&logo=github&color=C77DAA&labelColor=241722" alt="GitHub followers" /></a>
 <img src="https://komarev.com/ghpvc/?username=cybilal&style=for-the-badge&color=C77DAA&label=PROFILE+VIEWS" alt="Profile views" />
@@ -17,10 +17,10 @@
 ## About me
 
 ```text
-💡  Interested in: software, design, and useful digital experiences
+🎓  University student exploring software and technology
+💡  Interested in: programming, design, and useful digital experiences
 🛠️  Building: projects that turn ideas into practical solutions
-🚀  Focus: growing through consistent work and real-world projects
-🤝  Open to: learning, collaboration, and new challenges
+🚀  Goal: grow through consistent learning and real-world work
 ```
 
 ## Tools & technologies
@@ -45,7 +45,7 @@
 
 <div align="center">
 
-<i>Building with curiosity, consistency, and purpose.</i>
+<i>Learning with purpose. Building one project at a time.</i>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=241722,80456F,C77DAA&height=100&section=footer" width="100%" alt="Plum waving footer" />
 
